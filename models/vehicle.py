@@ -1,4 +1,8 @@
-class Vehicle:
+
+from abc import ABC, abstractmethod
+
+
+class Vehicle(ABC):
     def __init__(self, brand, model, year):
         self.brand = brand
         self.model = model
@@ -29,6 +33,10 @@ class Vehicle:
 
     def get_info(self):
         return f"{self.brand} {self.model}, {self.year}, скорость: {self.speed} км/ч"
-    
+
     def __str__(self):
         return f"{self.brand} {self.model}, {self.year}, скорость: {self.speed} км/ч"
+
+    @abstractmethod
+    def move(self):
+        pass

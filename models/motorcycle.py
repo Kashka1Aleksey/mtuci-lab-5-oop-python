@@ -9,3 +9,6 @@ class Motorcycle(Vehicle):
 
     def get_info(self):
         return f"{super().get_info()}, наличие коляски: {self.has_sidecar}"
+
+    def move(self):
+        return "Мотоцикл движется по дороге"
