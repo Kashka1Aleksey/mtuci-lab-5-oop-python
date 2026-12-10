@@ -1,4 +1,3 @@
-
 from models.car import Car
 from models.truck import Truck
 from models.motorcycle import Motorcycle
@@ -16,7 +15,7 @@ def main():
     garage.add_vehicle(truck)
     garage.add_vehicle(motorcycle)
 
-    print("\nВсе транспортные средства в гараже:")
+    print("\nВсе транспортные средства:")
     garage.show_all()
 
     print("\nПоиск по марке BMW:")
