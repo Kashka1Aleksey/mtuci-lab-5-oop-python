@@ -1,9 +1,8 @@
 
-from models.vehicle import Vehicle
+from models.car import Car
 
 
-car = Vehicle("Toyota", "Camry", 2022)
-
-car.speed = 80
+car = Car("BMW", "M5", 2024, 4)
 
 print(car)
+print(car.get_info())
