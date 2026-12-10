@@ -1,6 +1,7 @@
 from models.car import Car
 from models.truck import Truck
 from models.motorcycle import Motorcycle
+from models.bus import Bus
 from garage import Garage
 
 
@@ -10,24 +11,21 @@ def main():
     car = Car("BMW", "M5", 2024, 4)
     truck = Truck("Volvo", "FH", 2023, 18000)
     motorcycle = Motorcycle("Ural", "Gear Up", 2022, True)
+    bus = Bus("ЛиАЗ", "5292", 2024, 100, 25)
 
-    garage.add_vehicle(car)
-    garage.add_vehicle(truck)
-    garage.add_vehicle(motorcycle)
+    vehicles = [car, truck, motorcycle, bus]
 
-    print("\nВсе транспортные средства:")
-    garage.show_all()
-
-    print("\nПоиск по марке BMW:")
-    found_vehicles = garage.find_by_brand("BMW")
-
-    for vehicle in found_vehicles:
+    print("Все транспортные средства:")
+    for vehicle in vehicles:
         print(vehicle.get_info())
+        print(vehicle.move())
+        print()
 
-    print("\nУдаление автомобиля:")
-    garage.remove_vehicle(car)
+    print("Добавление транспорта в гараж:")
+    for vehicle in vehicles:
+        garage.add_vehicle(vehicle)
 
-    print("\nГараж после удаления:")
+    print("\nСодержимое гаража:")
     garage.show_all()
 
 
